@@ -1,0 +1,79 @@
+/* SAMP-Style Chat Theme */
+
+/* Remove background box - SAMP = floating text */
+#app,
+.chat-window,
+.chat-messages {
+  background-color: transparent !important;
+  background: transparent !important;
+}
+
+/* Enable scrolling with hidden scrollbar */
+.chat-messages {
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  pointer-events: auto !important;
+
+  /* Hide scrollbar - Firefox */
+  scrollbar-width: none;
+  /* Hide scrollbar - IE/Edge */
+  -ms-overflow-style: none;
+}
+
+/* Hide scrollbar - Chrome, Safari, Edge */
+.chat-messages::-webkit-scrollbar {
+  display: none;
+}
+
+/* Text shadow for readability without background */
+.msg {
+  text-shadow:
+    1px 1px 1px rgba(0,0,0,0.9),
+    -1px -1px 1px rgba(0,0,0,0.9),
+    1px -1px 1px rgba(0,0,0,0.9),
+    -1px 1px 1px rgba(0,0,0,0.9),
+    0px 1px 1px rgba(0,0,0,0.9),
+    0px -1px 1px rgba(0,0,0,0.9),
+    1px 0px 1px rgba(0,0,0,0.9),
+    -1px 0px 1px rgba(0,0,0,0.9) !important;
+}
+
+/* Timestamp styling */
+.chat-ts {
+  color: rgba(200, 200, 200, 0.8);
+  font-size: inherit;
+}
+
+/* Darker input bar */
+.chat-input > div.input {
+  background-color: rgba(0, 0, 0, 0.6) !important;
+}
+
+/* Darker suggestions */
+.suggestions {
+  background-color: rgba(0, 0, 0, 0.6) !important;
+}
+
+/* Noclip 2026-11-16: smaller chat text (was the default ~1.65vh) */
+.chat-window,
+.chat-messages,
+.msg,
+.msg span,
+.msg div {
+  font-size: 1.25vh !important;
+  line-height: 1.35 !important;
+}
+.msg {
+  margin-bottom: 1px !important;
+}
+.chat-input,
+.chat-input textarea,
+.chat-input > div.input,
+.suggestions {
+  font-size: 1.35vh !important;
+}
+
+/* Hide state text shadow */
+.chat-hide-state {
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.9) !important;
+}
